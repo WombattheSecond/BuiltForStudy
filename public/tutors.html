@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutors | Built For Study</title>
+<meta name="description" content="Meet the Built For Study tutors and see which subjects and year levels they teach.">
+<meta name="theme-color" content="#f5edd9">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Libre+Bodoni:wght@700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/logo.png" width="58" height="58" alt="">Built For Study</a>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+<nav class="nav" id="nav" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="tutors.html" aria-current="page">Tutors</a>
+<a href="about.html">About</a>
+<a class="btn" href="book.html">Book a session</a>
+</nav></div></header>
+<main id="main">
+
+<section class="top"><div class="wrap"><h1><span class="w"><span style="--i:0">Find</span></span> <span class="w"><span style="--i:1">your</span></span> <span class="w"><span style="--i:2">tutor</span></span></h1><p class="lead" data-rise style="--i:3">Filter by subject and year level, then open a book to see what that tutor teaches and when they are free.</p></div></section>
+<section class="tutors"><div class="wrap"><h2 class="sr">Our tutors</h2><div class="filters"><div><span class="label" id="cl">Subject</span><div class="chips" id="chips" role="group" aria-labelledby="cl"></div></div><div><label class="label" for="year">Year level</label><select class="f" id="year"></select></div></div>
+<p class="count" id="count" role="status"></p><div class="shelf" id="grid"></div>
+<div class="empty" id="none" hidden><h3>No match on the shelf yet</h3><p>No tutor covers that subject at that year level. Try a different year, or clear the filters.</p><br><button class="btn" type="button" id="reset">Clear filters</button></div></div></section>
+<dialog class="spread" id="profile" aria-labelledby="pname"><button class="close" type="button" aria-label="Close profile"><svg width="18" height="18" viewBox="0 0 18 18" stroke="#264660" stroke-width="3" stroke-linecap="round"><path d="m2 2 14 14M16 2 2 16"/></svg></button><div id="spread"></div></dialog>
+
+</main>
+<footer class="foot"><div class="wrap">
+<div><a class="brand" href="index.html"><img src="assets/logo.png" width="84" height="84" alt="" loading="lazy">Built For Study</a></div>
+<ul><li><a href="index.html">Home</a></li><li><a href="tutors.html">Tutors</a></li><li><a href="about.html">About</a></li><li><a href="book.html">Book a session</a></li></ul>
+<ul id="contact"></ul>
+<small>© <span id="yr">2026</span> Built For Study</small>
+</div></footer>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/tutors.js"></script>
+</body>
+</html>
